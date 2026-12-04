@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Code for: Super-twisting sliding modes for complex-valued nonlinear systems with matched disturbances"
+authors:
+  - family-names: Alsheikh
+    given-names: Laith
+    affiliation: "Manara University, Latakia, Syria"
+license: MIT
+type: software
